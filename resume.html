@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SkillVerse AI | Resume Analyzer</title>
+
+<link rel="stylesheet" href="css/resume.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📄 AI Resume Analyzer</h1>
+
+<p>Upload your resume and get instant feedback.</p>
+
+<div class="upload-box">
+
+<i class="fa-solid fa-file-arrow-up"></i>
+
+<input type="file" id="resumeFile">
+
+<button onclick="analyzeResume()">
+
+Analyze Resume
+
+</button>
+
+</div>
+
+<div id="result">
+
+<h2>Your Resume Score</h2>
+
+<div class="circle">
+
+<span id="score">
+
+0%
+
+</span>
+
+</div>
+
+<div id="tips">
+
+<p>
+
+Upload your resume to receive AI suggestions.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/resume.js"></script>
+
+</body>
+
+</html>

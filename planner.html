@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SkillVerse AI | Study Planner</title>
+
+<link rel="stylesheet" href="css/planner.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📅 Smart Study Planner</h1>
+
+<p>Plan your daily learning and stay productive.</p>
+
+<div class="planner">
+
+<div class="task-box">
+
+<input
+type="text"
+id="taskInput"
+placeholder="Enter today's task...">
+
+<button onclick="addTask()">
+
+<i class="fa-solid fa-plus"></i>
+
+Add Task
+
+</button>
+
+</div>
+
+<ul id="taskList">
+
+</ul>
+
+</div>
+
+<div class="timer">
+
+<h2>⏰ Pomodoro Timer</h2>
+
+<h1 id="time">
+
+25:00
+
+</h1>
+
+<div class="buttons">
+
+<button onclick="startTimer()">
+
+Start
+
+</button>
+
+<button onclick="pauseTimer()">
+
+Pause
+
+</button>
+
+<button onclick="resetTimer()">
+
+Reset
+
+</button>
+
+</div>
+
+</div>
+
+<div class="goal-card">
+
+<h2>🎯 Daily Goal</h2>
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+<p id="goalText">
+
+0% Completed
+
+</p>
+
+</div>
+
+</div>
+
+<script src="js/planner.js"></script>
+
+</body>
+
+</html>

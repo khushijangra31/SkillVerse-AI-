@@ -1,0 +1,187 @@
+/*==========================
+    STUDY PLANNER CSS
+==========================*/
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:#fff;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.container{
+width:100%;
+max-width:900px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+padding:35px;
+border-radius:25px;
+box-shadow:0 20px 40px rgba(0,0,0,.4);
+}
+
+.container h1{
+text-align:center;
+font-size:38px;
+margin-bottom:10px;
+}
+
+.container p{
+text-align:center;
+color:#cbd5e1;
+margin-bottom:30px;
+}
+
+.task-box{
+display:flex;
+gap:15px;
+margin-bottom:25px;
+}
+
+.task-box input{
+flex:1;
+padding:15px;
+border:none;
+outline:none;
+border-radius:12px;
+background:#1e293b;
+color:white;
+font-size:16px;
+}
+
+.task-box button{
+padding:15px 25px;
+border:none;
+border-radius:12px;
+background:#38bdf8;
+font-weight:700;
+cursor:pointer;
+transition:.3s;
+}
+
+.task-box button:hover{
+transform:translateY(-3px);
+}
+
+#taskList{
+list-style:none;
+margin-bottom:35px;
+}
+
+#taskList li{
+background:#1e293b;
+padding:15px;
+margin-bottom:12px;
+border-radius:12px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.task-actions button{
+margin-left:10px;
+padding:8px 12px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.complete{
+background:#22c55e;
+color:#fff;
+}
+
+.delete{
+background:#ef4444;
+color:#fff;
+}
+
+.timer{
+margin-top:30px;
+background:#1e293b;
+padding:25px;
+border-radius:18px;
+text-align:center;
+}
+
+#time{
+font-size:60px;
+margin:20px 0;
+color:#38bdf8;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.buttons button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+background:#38bdf8;
+font-weight:700;
+cursor:pointer;
+}
+
+.goal-card{
+margin-top:35px;
+background:#1e293b;
+padding:25px;
+border-radius:18px;
+}
+
+.progress{
+height:14px;
+background:#334155;
+border-radius:20px;
+overflow:hidden;
+margin:20px 0;
+}
+
+#progressBar{
+height:100%;
+width:0%;
+background:#22c55e;
+transition:.5s;
+}
+
+#goalText{
+text-align:center;
+font-weight:600;
+}
+
+@media(max-width:768px){
+
+.task-box{
+flex-direction:column;
+}
+
+.task-box button{
+width:100%;
+}
+
+#time{
+font-size:45px;
+}
+
+.buttons{
+flex-direction:column;
+}
+
+.buttons button{
+width:100%;
+}
+
+}
